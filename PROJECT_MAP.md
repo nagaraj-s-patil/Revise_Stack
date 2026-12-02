@@ -10,7 +10,7 @@
 | Owner | Nagaraj S Patil, Bengaluru, fresher. Apply-by date **2027-01-28** (`DEADLINE` in `js/core/config.js`). |
 | Repo / live | github.com/nagaraj-s-patil/Revise_Stack (branch `main`) → https://nagaraj-s-patil.github.io/Revise_Stack/ |
 | Stack | Plain HTML + CSS + JavaScript ES modules. **No build step, no framework.** Firebase (Google sign-in + Firestore) for storage. |
-| Version | `APP_VERSION` in `js/data/changelog.js` (now **2.9**). `package.json` version is old and unused. |
+| Version | `APP_VERSION` in `js/data/changelog.js` (now **3.0**). `package.json` version is old and unused. |
 | Commands | `npm start` (local server `tools/serve.mjs`, PORT env), `npm test` (96 tests, must pass), `npm run precache` (rewrites the file list in `sw.js`; **tests fail if stale**), `npm run syllabus` (rebuild syllabus json). |
 | Theme | **Always light** (white page, orange `#FF7A00` accent, peach hero). Dark tokens exist but only apply with `data-theme="dark"` on `<html>`; the app does not set it. Font: Plus Jakarta Sans. |
 | User style | Wants honest, direct, simple English. Real buttons (not text links). No made-up numbers (no XP, habits, achievements). |
@@ -24,7 +24,7 @@
 
 **Pages — `js/pages/`** (one per route) · **Shell** `js/shell.js` picks page, wraps with sidebar/top bar/header/tabs · `js/ui/router.js` hash routes · `js/app.js` entry · `js/pwa.js` install + service worker · `js/boot-guard.js` error hint.
 
-**Components — `js/ui/components/`**: `nav.js` sidebar + bottom tabs · `topbar.js` search/streak/avatar (wide screens) · `header.js` phone top bar · `dashboard.js` hero, 4 tiles, path/project cards · `dash-widgets.js` Study Plan, Progress chart, Next Goal, Subjects donut, Upcoming, Level Up · `charts.js` svg()/donut() · `study.js` copy-prompt card (modes, I-don't-know, **Copy mistakes-only prompt**) · `result-flow.js` save/undo/edit result · `history.js` · `badge.js` (badge, preBadge, stars) · `whats-new.js` · `youtube-card.js` · `links-card.js` · `install-card.js` · `icons.js` · `hero-art.js` (laptop SVG, used on sign-in only) · `toast.js`. Helpers: `js/ui/dom.js` (`h()`, `copyText`, `hideLabel`), `format.js`, `messages.js`, `draft.js`, `render.js`.
+**Components — `js/ui/components/`**: `nav.js` sidebar + bottom tabs · `topbar.js` search/streak/avatar (wide screens) · `header.js` phone top bar · `dashboard.js` hero, 4 tiles, path/project cards · `dash-widgets.js` Study Plan, Progress chart, Next Goal, Subjects donut, Upcoming, Level Up · `charts.js` svg()/donut() · `study.js` copy-prompt card (modes, I-don't-know, **Copy mistakes-only prompt**) · `result-flow.js` save/undo/edit result · `history.js` · `badge.js` (badge, preBadge, stars) · `whats-new.js` · `youtube-card.js` · `links-card.js` · `install-card.js` · `icons.js` (Bootstrap Icons paths, viewBox 16, fill currentColor; swap an icon by pasting new paths) · `hero-art.js` (laptop SVG, used on sign-in only) · `toast.js`. Helpers: `js/ui/dom.js` (`h()`, `copyText`, `hideLabel`), `format.js`, `messages.js`, `draft.js`, `render.js`.
 
 **Cloud** `js/cloud/sync.js` + `config.js` (Firebase config, DB id `default`) · `firestore.rules` (own document only).
 **Data** `data/syllabus/phase-*.json` + `index.json` (11 phases, 117 topics; fields `id,name,tag,core,importance 1–5,needs[],before`) · `data/projects.json` (empty) · `js/data/syllabus.js` loader+validator · `js/data/changelog.js` What's-new text.
@@ -91,6 +91,7 @@ Tokens in `css/tokens.css`: `--accent #B93A08`, `--accent-fill #FF7A00`, `--page
 
 | Date | Ver | What changed | Main files |
 |---|---|---|---|
+| 2026-12-02 | 3.0 | All icons replaced with Bootstrap Icons (MIT, licence in `docs/LICENSE-bootstrap-icons.txt`) | `components/icons.js`, `docs/` |
 | 2026-12-02 | 2.9 | Created this project map. No app change. | `PROJECT_MAP.md` |
 | 2026-11-20 | 2.9 | Learning Path v2: topic cards grid, Cards/List switch, sticky phase jump bar, phase colour sections, closed-phase status strip | `pages/syllabus.js`, `css/dashboard.css`, `state/session.js` |
 | 2026-11-20 | 2.8 | Learning Path redesign: progress ring, count chips, Up next, phase cards, status icons | `pages/syllabus.js`, `css/dashboard.css` |
