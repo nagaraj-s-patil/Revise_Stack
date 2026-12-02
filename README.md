@@ -10,6 +10,8 @@ You take the tests in ChatGPT or Claude. Revise Stack plans your day, records yo
 - No server of your own and no build step. Plain HTML, CSS and JavaScript.
 - Orange and black theme taken from the logo, with light and dark mode that follow the phone setting.
 
+> **Working on this app with an AI?** Read [PROJECT_MAP.md](PROJECT_MAP.md) first. It lists every file, route, rule and update.
+
 ## App map
 
 <p align="center"><img src="docs/app-map.png" alt="Revise Stack app map: Overview, Learning Path, Interview Prep, Projects, Progress and Backup, the study flow, levels and cloud sync" width="900"></p>
